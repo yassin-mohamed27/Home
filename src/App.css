@@ -1,4 +1,11 @@
+@import url('https://fonts.googleapis.com/css2?family=BBH+Hegarty&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+}
 .navbar-nav .nav-link.active, .navbar-nav .nav-link.show{
+
     background-color: #1abc9c;
     border-radius: 10px;
 
@@ -22,4 +29,4 @@ body{
   opacity: 1;
 }
 
-@import url('https://fonts.googleapis.com/css2?family=BBH+Hegarty&display=swap');
+
